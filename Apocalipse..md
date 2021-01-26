@@ -1,0 +1,1 @@
+Na cidade de wenysville três amigos, Jhow,Cris e Lipe e seu cão fred. fogem da cidade por conta de um apocalipse.
